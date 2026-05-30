@@ -1,0 +1,11 @@
+[package]
+name = "myscip-cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+scip = "0.7"                                  # 最新版，自带 prost 封装
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+protobuf = "3.7"      # 与 scip 内部版本一致
+rusqlite = { version = "0.31", features = ["bundled"] }   # 新增这一行
